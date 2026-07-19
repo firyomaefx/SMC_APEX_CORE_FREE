@@ -4,6 +4,23 @@ Version: `0.18.5`
 
 SMC APEX CORE Free is the User Command Center for logger-only Gold/XAUUSD research. It installs and monitors the compiled MT5 EA, shows H4/H1 planning information, manages Telegram preferences, and can synchronize approved logger data after device activation.
 
+## Trial and paid access
+
+The same standalone User application supports both User access states. It does
+not contain Owner controls.
+
+| Access state | Duration | Available capabilities |
+| --- | --- | --- |
+| Trial User | 60 days from server activation | Local logger, MT5 EA repair, H1/H4 plans, Telegram, updates, and activated device sync. |
+| Paid User | Active subscription term | Retains User capabilities after payment and receives the supported paid-user feature set. |
+| Expired User | After trial or subscription expiry | Local logger and local data remain available; protected cloud and premium capabilities are read-only until renewal. |
+
+Trial dates are anchored on the licensing service, not the Windows clock. A
+licence permits up to two validated PC/VPS devices. Renewal preserves local
+data and settings. Neither Trial User nor Paid User can access Owner APIs,
+central customer data, model publishing, licensing administration, or owner
+execution controls.
+
 ## Included
 
 - `bin/SMC_APEX_CORE_USER.exe`
@@ -35,4 +52,3 @@ This release is logger-only. It does not send, modify, or close broker orders. I
 ## Updates
 
 Manual update is supported: download the next verified Free release, close the User Command Center, extract over the existing application folder, and reopen it. Your local databases and configuration are stored outside the release folder and are preserved. Automatic update discovery is only used when a separately configured, signed update channel is available.
-
