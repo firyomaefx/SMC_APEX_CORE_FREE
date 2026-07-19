@@ -1,0 +1,12 @@
+SMC APEX CORE Free Distribution License
+
+Copyright (c) 2026 SMC APEX CORE. All rights reserved.
+
+The compiled Free application and compiled MT5 EA may be used only under an
+issued account or invitation and only for logger-only research use. You may
+not reverse engineer, decompile, redistribute, resell, sublicense, remove
+notices from, or use the software to place broker orders.
+
+The software is supplied without warranty. It is not investment advice and no
+profitability result is promised. Use at your own risk and comply with broker,
+market, and local-law requirements.

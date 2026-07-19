@@ -1,0 +1,16 @@
+# Release binaries are attached to signed GitHub Releases, not committed.
+/bin/
+/mt5/
+
+# Never publish local state or credentials.
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.parquet
+*.log
+*.zip
+*.token
+*.key
+*.pem
+*.env
