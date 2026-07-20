@@ -2,6 +2,17 @@
 
 Release date: 2026-07-20
 
+Package refresh: `Free Update 1`
+
+## User access update
+
+- The User application now displays the server-anchored Trial User, Paid User,
+  or read-only state.
+- Trial reminders appear during the final 14 days of the 60-day trial.
+- Paid User access unlocks extended local history and insights through
+  licence-checked local APIs.
+- Owner routes remain blocked by the User backend in every access state.
+
 ## Included
 
 - User-only Windows Command Center.
