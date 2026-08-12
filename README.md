@@ -1,4 +1,14 @@
-# SMC APEX CORE Free
+# Archived: SMC APEX CORE Free
+
+This legacy repository is read-only. Free-trial and Paid users now use the same
+**SMC APEX CORE User** application. Download the current User release from:
+
+https://github.com/firyomaefx/SMC_APEX_CORE_RELEASES/releases/latest
+
+Entitlement controls Trial and Paid access; users do not need separate apps.
+Existing local settings and logger data are preserved during supported updates.
+
+## Legacy Documentation
 
 Version: `0.18.5`
 
